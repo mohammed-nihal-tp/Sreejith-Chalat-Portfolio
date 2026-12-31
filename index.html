@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob:; connect-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Sreejith Chalat — Actor • Director • Script Writer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,400&family=JetBrains+Mono:wght@300;400;500;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body class="is-loading">
+    <!-- Name-reveal loader: outline -> fill -> iris -->
+    <div id="cinema-loader" role="status" aria-label="Loading Sreejith Chalat portfolio">
+        <span class="loader-meta loader-meta-top">Actor / Director / Script writer</span>
+        <div class="loader-name" aria-hidden="true">
+            <span class="ld-line ld-line-1"><span class="ld-outline">Sreejith</span><span class="ld-fill">Sreejith</span></span>
+            <span class="ld-line ld-line-2"><span class="ld-outline">Chalat</span><span class="ld-fill">Chalat</span></span>
+        </div>
+        <span class="loader-meta loader-meta-bottom" id="loader-percent">0%</span>
+        <button id="skip-loader" class="skip-btn" type="button">Skip intro</button>
+    </div>
+    <div class="iris-ring" id="iris-ring" aria-hidden="true"></div>
+
+    <!-- Subtle Film Grain & Optional Letterbox Bars -->
+    <div class="film-grain"></div>
+    <div class="letterbox-bar letterbox-top"></div>
+    <div class="letterbox-bar letterbox-bottom"></div>
+
+    <!-- Custom Interactive Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-ring"></div>
+
+    <!-- Minimalist Camera Viewfinder HUD -->
+    <div class="viewfinder-hud" aria-hidden="true">
+        <div class="hud-corner top-left"></div>
+        <div class="hud-corner top-right"></div>
+        <div class="hud-corner bottom-left"></div>
+        <div class="hud-corner bottom-right"></div>
+        <div class="hud-meta hud-top">
+            <span class="rec-badge"><span class="rec-dot"></span> REC</span>
+            <span id="timecode">00:00:00:00</span>
+        </div>
+        <div class="hud-meta hud-bottom">
+            <span>24 FPS • ISO 800 • 35MM ANAMORPHIC</span>
+            <span>SIMPLE CUT PROD.</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-mark">SC</span>
+                <span class="logo-sub">SIMPLE CUT</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active" data-scene="01">Home</a></li>
+                <li><a href="#about" class="nav-link" data-scene="02">Vision</a></li>
+                <li><a href="#portfolio" class="nav-link" data-scene="03">Filmography</a></li>
+                <li><a href="#skills" class="nav-link" data-scene="04">Craft</a></li>
+                <!-- <li><a href="#testimonials" class="nav-link" data-scene="05">Press</a></li> -->
+                <li><a href="#contact" class="nav-link" data-scene="05">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="aspect-toggle" class="hud-btn" title="Toggle 2.39:1 Cinema Letterbox">
+                    <i class="fas fa-film"></i> <span>2.39:1</span>
+                </button>
+                <button class="hamburger" aria-label="Toggle Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Scene 01: Hero -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-stage">
+                <h1 class="hero-name" aria-label="Sreejith Chalat">
+                    <span class="name-line name-top" aria-hidden="true"><span class="name-mask"><span class="name-text">Sreejith</span></span></span>
+                    <span class="name-line name-bottom" aria-hidden="true"><span class="name-text" id="name-typed" data-text="CHALAT">Chalat</span><span class="type-cursor" id="type-cursor">_</span></span>
+                </h1>
+                <div class="hero-portrait">
+                    <img src="photo.png" alt="Sreejith Chalat, director and actor" class="hero-photo">
+                </div>
+            </div>
+
+            <div class="hero-foot">
+                <p class="hero-tagline">Actor &bull; Director &bull; Script Writer</p>
+                <p class="hero-description">
+                    Bringing stories to life through compelling performances, minimalist visual poetry, and visionary direction.
+                </p>
+                <div class="production-badge">
+                    <span class="badge-line"></span>
+                    <span>Founder of <strong>SIMPLE CUT Productions</strong></span>
+                </div>
+                <div class="hero-cta">
+                    <a href="#portfolio" class="btn-primary">
+                        <span>Explore works</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="https://youtube.com/@simplecutdotcom" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+                        <i class="fab fa-youtube"></i>
+                        <span>Watch reel</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Camera reveal (scroll): lens -> turn around -> screen opens -> zoom in -> section -->
+    <section id="reveal" class="cam-reveal" aria-hidden="true">
+        <div class="cr-stage">
+            <canvas id="cr-canvas"></canvas>
+            <div class="cr-final">
+                <div class="cr-final-inner">
+                    <span class="cf-corner cf-tl"></span>
+                    <span class="cf-corner cf-tr"></span>
+                    <span class="cf-corner cf-bl"></span>
+                    <span class="cf-corner cf-br"></span>
+                    <span class="cf-dot"></span>
+                    <span class="cf-rec">REC</span>
+                    <span class="cf-tc" id="cr-tc">00:00:00:00</span>
+                    <span class="cf-tag">SCENE 02 // INT. AUTEUR'S NOTES</span>
+                    <h2 class="cf-title">The Director's <em>Statement</em></h2>
+                    <span class="cf-fps">24 FPS &nbsp;&bull;&nbsp; ISO 800</span>
+                    <span class="cf-prod">SIMPLE CUT PROD.</span>
+                    <span class="cf-scan"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 02: About / Director's Statement -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="scene-tag">SCENE 02 // INT. AUTEUR'S NOTES</span>
+                <h2 class="section-title">The Director's <span class="italic-accent">Statement</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="script-box reveal tilt-card" data-tilt-max="5">
+                    <div class="card-glare"></div>
+                    <div class="script-header">
+                        <span>FADE IN:</span>
+                        <span>PAGE 01.</span>
+                    </div>
+                    <div class="about-text">
+                        <p>
+                            With over 9 years in the entertainment industry, I have had the privilege of bringing complex characters to life on stage and screen. My journey spans from critically acclaimed theater productions to award-winning films and innovative digital content.
+                        </p>
+                        <p>
+                            As a director, I focus on creating immersive experiences that resonate with audiences on a profound level. My approach combines technical expertise with emotional intelligence to craft narratives that challenge and inspire.
+                        </p>
+                        <p>
+                            Beyond performance and direction, I am passionate about mentoring emerging talent and contributing to the evolution of storytelling in the digital age through <strong>SIMPLE CUT Productions</strong>.
+                        </p>
+                    </div>
+                    <div class="script-footer">CUT TO:</div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat-card reveal tilt-card" data-tilt-max="10">
+                        <div class="card-glare"></div>
+                        <span class="stat-index">01 / TIMELINE</span>
+                        <h3 class="stat-number" data-target="9" data-suffix="+">9+</h3>
+                        <p>Years of Storytelling Experience</p>
+                    </div>
+                    <div class="stat-card reveal tilt-card" data-tilt-max="10">
+                        <div class="card-glare"></div>
+                        <span class="stat-index">02 / ARCHIVE</span>
+                        <h3 class="stat-number" data-target="10" data-suffix="+">10+</h3>
+                        <p>Completed Film &amp; Stage Projects</p>
+                    </div>
+                    <div class="stat-card reveal tilt-card" data-tilt-max="10">
+                        <div class="card-glare"></div>
+                        <span class="stat-index">03 / RECOGNITION</span>
+                        <h3 class="stat-number" data-target="1" data-suffix="">1</h3>
+                        <p>Award Won for Excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 03: Portfolio / Filmography -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="scene-tag">SCENE 03 // SELECTED FILMOGRAPHY</span>
+                <h2 class="section-title">Featured <span class="italic-accent">Reels &amp; Works</span></h2>
+            </div>
+
+            <div class="portfolio-filters reveal">
+                <button class="filter-btn active" data-filter="all">All Cuts</button>
+                <button class="filter-btn" data-filter="acting">Acting</button>
+                <button class="filter-btn" data-filter="directing">Directing</button>
+                <button class="filter-btn" data-filter="producing">Script &amp; Production</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <!-- Item 1 -->
+                <article class="portfolio-item reveal tilt-card" data-category="acting" data-tilt-max="8">
+                    <div class="card-glare"></div>
+                    <div class="portfolio-image">
+                        <span class="reel-code">REEL 01 // WEB SERIES</span>
+                        <img src="image.png" alt="Thattumpuram Club">
+                        <div class="fallback-poster">
+                            <i class="fas fa-masks-theater"></i>
+                            <span>THATTUMPURAM CLUB</span>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <span class="role-tag">Acting</span>
+                            <h3>Thattumpuram Club</h3>
+                            <p>One of Lead Actors &mdash; Web Series</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Item 2 -->
+                <article class="portfolio-item reveal tilt-card" data-category="directing" data-tilt-max="8">
+                    <div class="card-glare"></div>
+                    <div class="portfolio-image">
+                        <span class="reel-code">REEL 02 // SHORT FILM</span>
+                        <img src="image.png" alt="Angane Njanum">
+                        <div class="fallback-poster">
+                            <i class="fas fa-clapperboard"></i>
+                            <span>ANGANE NJANUM</span>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <span class="role-tag">Directing</span>
+                            <h3>Angane Njanum</h3>
+                            <p>Director &mdash; Short Film</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Item 3 -->
+                <article class="portfolio-item reveal tilt-card" data-category="producing" data-tilt-max="8">
+                    <div class="card-glare"></div>
+                    <div class="portfolio-image">
+                        <span class="reel-code">REEL 03 // COMMERCIAL</span>
+                        <img src="image.png" alt="Angane Njanum">
+                        <div class="fallback-poster">
+                            <i class="fas fa-pen-nib"></i>
+                            <span>AI FUTURE</span>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <span class="role-tag">Script &amp; Production</span>
+                            <h3>AI Future</h3>
+                            <p>Executive Producer &mdash; Commercial</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Item 4 -->
+                <article class="portfolio-item reveal tilt-card" data-category="acting" data-tilt-max="8">
+                    <div class="card-glare"></div>
+                    <div class="portfolio-image">
+                        <span class="reel-code">REEL 04 // COMMERCIAL</span>
+                        <img src="image.png" alt="Desi To Goal">
+                        <div class="fallback-poster">
+                            <i class="fas fa-video"></i>
+                            <span>DESk TO GOAL</span>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <span class="role-tag">Acting</span>
+                            <h3>Desk To Goal</h3>
+                            <p>Actor &mdash; Advertisement</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Item 5 -->
+                <article class="portfolio-item reveal tilt-card" data-category="directing" data-tilt-max="8">
+                    <div class="card-glare"></div>
+                    <div class="portfolio-image">
+                        <span class="reel-code">REEL 05 // DRAMA</span>
+                        <img src="image.png" alt="Angane Njanum">
+                        <div class="fallback-poster">
+                            <i class="fas fa-film"></i>
+                            <span>MARJAARA VIBE</span>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <span class="role-tag">Directing</span>
+                            <h3>Marjaara Vibe</h3>
+                            <p>Director &mdash; Psychological Drama</p>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Item 6 -->
+                <article class="portfolio-item reveal tilt-card" data-category="producing" data-tilt-max="8">
+                    <div class="card-glare"></div>
+                    <div class="portfolio-image">
+                        <span class="reel-code">REEL 06 // SHORT FILM</span>
+                        <img src="image.png" alt="Angane Njanum">
+                        <div class="fallback-poster">
+                            <i class="fas fa-scroll"></i>
+                            <span>ORUGATHIM PARAGATHIM</span>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <span class="role-tag">Script &amp; Production</span>
+                            <h3>Orugathim Paragathim</h3>
+                            <p>Producer &mdash; Short Film</p>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 04: Skills & Craft -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="scene-tag">SCENE 04 // TECHNICAL SPECIFICATIONS</span>
+                <h2 class="section-title">Craft &amp; <span class="italic-accent">Disciplines</span></h2>
+            </div>
+
+            <div class="skills-content">
+                <div class="skill-category reveal tilt-card" data-tilt-max="7">
+                    <div class="card-glare"></div>
+                    <div class="category-top">
+                        <span class="cat-num">01</span>
+                        <i class="fas fa-theater-masks"></i>
+                    </div>
+                    <h3>Performance</h3>
+                    <div class="skill-item">
+                        <div class="skill-label"><span>Stage Acting</span><span>95%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="95%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-label"><span>Film Acting</span><span>90%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-label"><span>Voice Acting</span><span>85%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal tilt-card" data-tilt-max="7">
+                    <div class="card-glare"></div>
+                    <div class="category-top">
+                        <span class="cat-num">02</span>
+                        <i class="fas fa-clapperboard"></i>
+                    </div>
+                    <h3>Direction</h3>
+                    <div class="skill-item">
+                        <div class="skill-label"><span>Film Direction</span><span>92%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="92%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-label"><span>Theater Direction</span><span>88%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="88%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-label"><span>Digital Content</span><span>80%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="80%"></div></div>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal tilt-card" data-tilt-max="7">
+                    <div class="card-glare"></div>
+                    <div class="category-top">
+                        <span class="cat-num">03</span>
+                        <i class="fas fa-sliders"></i>
+                    </div>
+                    <h3>Script &amp; Production</h3>
+                    <div class="skill-item">
+                        <div class="skill-label"><span>Project Management</span><span>90%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="90%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-label"><span>Budget Management</span><span>85%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="85%"></div></div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-label"><span>Team Leadership</span><span>95%</span></div>
+                        <div class="skill-bar"><div class="skill-fill" data-width="95%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scene 05: Testimonials / Critics' Notes 
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="scene-tag">SCENE 05 // CRITICS &amp; COLLABORATORS</span>
+                <h2 class="section-title">Industry <span class="italic-accent">Perspectives</span></h2>
+            </div>
+
+            <div class="testimonials-stage reveal tilt-card" data-tilt-max="5">
+                <div class="card-glare"></div>
+                <div class="quote-mark">&ldquo;</div>
+                <div class="testimonials-slider">
+                    <div class="testimonial active">
+                        <p>"Sreejith's performance was nothing short of extraordinary. His dedication to the craft and ability to embody complex characters on screen is truly remarkable."</p>
+                        <cite>&mdash; JK ART, Director</cite>
+                    </div>
+                    <div class="testimonial">
+                        <p>"Working with Sreejith as a director was an incredible experience. His visual precision and calm leadership brought out the finest work in everyone on set."</p>
+                        <cite>&mdash; Michael Chen, Producer</cite>
+                    </div>
+                    <div class="testimonial">
+                        <p>"Sreejith's commitment to storytelling excellence and narrative integrity make him a standout creative force. A true artist and collaborator."</p>
+                        <cite>&mdash; Emma Rodriguez, Casting Director</cite>
+                    </div>
+                </div>
+                <div class="testimonial-dots">
+                    <button class="dot active" aria-label="Slide 1"></button>
+                    <button class="dot" aria-label="Slide 2"></button>
+                    <button class="dot" aria-label="Slide 3"></button>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Scene 06: Contact / Call Sheet -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-card reveal tilt-card" data-tilt-max="4">
+                <div class="card-glare"></div>
+                <span class="scene-tag">SCENE 05 // CALL SHEET &amp; INQUIRIES</span>
+                <h2 class="section-title">Initiate a <span class="italic-accent">Production</span></h2>
+                <p class="contact-sub">Available for acting roles, film direction, script consultation, and collaborations via SIMPLE CUT Productions.</p>
+
+                <div class="contact-buttons">
+                    <a href="mailto:sreejithchalat27@gmail.com" class="contact-item" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://www.instagram.com/sreejithchalat" target="_blank" rel="noopener noreferrer" class="contact-item" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="https://youtube.com/@simplecutdotcom" target="_blank" rel="noopener noreferrer" class="contact-item" aria-label="YouTube">
+                        <i class="fab fa-youtube"></i>
+                        <span>YouTube</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-flex">
+            <p>&copy; 2026 Sreejith Chalat &bull; SIMPLE CUT Productions. All rights reserved.</p>
+            <p class="footer-credit">END CREDITS // SHOT ON DIGITAL</p>
+        </div>
+    </footer>
+
+    <!-- Three.js r128, self-hosted (no third-party script) -->
+    <script src="three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
